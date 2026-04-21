@@ -1,0 +1,4 @@
+database,ingestion_time,query_user_time,query_rating_time,count_time,ram_usage
+MongoDB,,,,,
+Redis,,,,,
+Neo4j,,,,,
